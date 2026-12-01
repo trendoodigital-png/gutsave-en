@@ -1,0 +1,30 @@
+# GutSave Explained
+
+> Plain-English explainer about GutSave, a gut comfort dietary supplement. Independent, supported by affiliate commissions, and not run by the brand or any seller. Facts checked 30 November 2026.
+
+## Key facts
+- One capsule a day with 6–8 oz of water; 30 capsules per bottle.
+- The label's allergen line says milk; fish collagen is also inside.
+- Bought online from the brand's website.
+- Refunds: within 60 days of delivery, all bottles plus packing slip mailed back at the buyer's cost.
+- We couldn't find any clinical trial on this exact finished product.
+- The website mentions Lion's Mane, but the label doesn't list it.
+- Label lines (per serving): Clean Marine® Wild Caught Hydrolyzed Fish Collagen Peptides (A-Fish) 300 mg; Organic Ceylon Cinnamon Powder 45 mg; Organic Irish Sea Moss Powder 45 mg; Papaya Seed Powder (Carica papaya L.) 45 mg; Nigellin™ Black Cumin Seed Extract (Nigella sativa, std. to 5% thymoquinone) 25 mg; Colostrum Powder (IgG 25%) 15 mg; Probiotic: L. paracasei, L. buchneri, L. brevis, L. hilgardii 12.5 mg (1.25 billion CFU); 3 Strain Probiotic: L. paracasei, L. reuteri, B. lactis BL-04 12.5 mg
+- Prices per order page: Two Bottles $79/bottle, total $158 (Shipping is $9.99 on this option), Six Bottles (pay for 3, get 3 free) $49/bottle, total $294 (Ships free, with 3 free bonuses), Three Bottles (2 + 1 free) $69/bottle, total $207 (Ships free)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://gutsave-en.vercel.app/): overview and product information
+- [Benefits](https://gutsave-en.vercel.app/#benefits)
+- [How It Works](https://gutsave-en.vercel.app/#how-it-works)
+- [Ingredients](https://gutsave-en.vercel.app/#ingredients)
+- [Pricing](https://gutsave-en.vercel.app/#pricing)
+- [FAQ](https://gutsave-en.vercel.app/#faqs)
+- [Sources](https://gutsave-en.vercel.app/#sources): educational resources
+- [Privacy Policy](https://gutsave-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://gutsave-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://gutsave-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://gutsave-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://gutsave-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://gutsave-en.vercel.app/refund-policy/)
